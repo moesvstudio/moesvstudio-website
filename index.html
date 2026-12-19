@@ -366,6 +366,15 @@
       .L60 .plat .pname { font-size: 2.4cqw; font-weight: 900; color: var(--white); white-space: nowrap; }
       .L60 .plat .handle { grid-column: 2; font-size: 1.95cqw; white-space: nowrap; font-weight: 700; color: var(--muted); overflow-wrap: anywhere; min-width: 0; }
       .L60 .plat .arr { grid-row: 1 / span 2; grid-column: 3; font-size: 2.3cqw; font-weight: 900; color: var(--acc); }
+      .L60 .cstats { display: flex; flex-wrap: wrap; gap: 1cqw; justify-content: center; width: 100%; margin-top: 1.8cqw; }
+      .L60 .cstat {
+        font-size: 2.05cqw; font-weight: 600; line-height: 1.4; color: var(--soft);
+        border: 1px solid rgba(255,255,255,0.14); border-radius: 999px; padding: 0.7cqw 1.6cqw;
+        background: linear-gradient(160deg, rgba(255,255,255,0.055), rgba(255,255,255,0.012));
+        max-width: 100%; overflow-wrap: anywhere;
+      }
+      .L60 .cstat b { color: var(--white); font-weight: 900; }
+      .L60 #videos .tstats b { font-size: 4.1cqw; letter-spacing: -0.02em; white-space: nowrap; }
       .L60 .series { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.6cqw; margin-top: 3cqw; }
       .L60 .series-card { border-radius: 2.2cqw; padding: 2.8cqw; text-align: center; }
       .L60 .series-card:nth-child(1) { --a1: rgba(240,168,50,0.85); --a2: rgba(87,199,163,0.8); --acc: var(--amber); }
@@ -475,6 +484,9 @@
         .L60 .plat .pname { font-size: 3.8cqw; }
         .L60 .plat .handle { font-size: 3.6cqw; }
         .L60 .plat .arr { font-size: 3.6cqw; }
+        .L60 .cstats { gap: 1.6cqw; margin-top: 3cqw; }
+        .L60 .cstat { font-size: 3.2cqw; padding: 1.2cqw 2.6cqw; }
+        .L60 #videos .tstats b { font-size: 6.4cqw; }
         .L60 .series { grid-template-columns: 1fr; }
         .L60 .series-card .kick { font-size: 3cqw; }
         .L60 .series-card h3 { font-size: 5.2cqw; }
@@ -533,11 +545,11 @@
               <p class="cat">True crime, visual-first</p>
               <p>Video production is the foundation of Moesvstudio<span class="reg">®</span>. Our true-crime documentaries combine rigorous research into verified cases with a visual-first approach — maps, timelines, and documents tell the story, supported by concise narration.</p>
               <p class="motto">LESS TALK, MORE VISUAL!</p>
-              <div class="tstats" aria-label="Social media statistics across all platforms">
-                <div class="cell"><b>2,285+</b><span>Reels &amp; videos posted across all platforms</span></div>
-                <div class="cell"><b>4,125+</b><span>Followers &amp; subscribers across all platforms</span></div>
-                <div class="cell"><b>8,138+</b><span>Likes counted across all platforms</span></div>
-                <div class="cell"><b>100%</b><span>Documented, real cases — no invented stories</span></div>
+              <div class="tstats" aria-label="Social media statistics across all channels">
+                <div class="cell"><b>2,482+</b><span>Videos &amp; posts across all channels</span></div>
+                <div class="cell"><b>4,352</b><span>Followers &amp; subscribers across all channels</span></div>
+                <div class="cell"><b>277,772</b><span>Known YouTube lifetime views</span></div>
+                <div class="cell"><b>14</b><span>Videos posted every day</span></div>
               </div>
 
               <h3 class="sub-h">Follow along</h3>
@@ -551,6 +563,7 @@
                     <li><a class="plat" href="https://www.tiktok.com/@moesvstudio" target="_blank" rel="noopener" aria-label="Moes Visual Studio on TikTok, @moesvstudio (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M14.5 4v10.2"/><path d="M14.5 4c.4 2.6 2.1 4.3 4.8 4.6"/><circle cx="10.6" cy="17.6" r="3.9"/></svg></span><span class="pname">TikTok</span><span class="handle">@moesvstudio</span><span class="arr" aria-hidden="true">↗</span></a></li>
                     <li><a class="plat" href="https://www.facebook.com/moesvstudio/" target="_blank" rel="noopener" aria-label="Moes Visual Studio on Facebook, Moes Visual Studio (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 21v-7h2.6l.5-3.2h-3.1V8.7c0-.9.4-1.5 1.6-1.5h1.7V4.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4v2.2H8.2V14h2.7v7z"/></svg></span><span class="pname">Facebook</span><span class="handle">Moes Visual Studio</span><span class="arr" aria-hidden="true">↗</span></a></li>
                   </ul>
+                  <div class="cstats" aria-label="Moes Visual Studio statistics as of December 18, 2026"><span class="cstat"><b>Facebook</b> 3,669 followers</span><span class="cstat"><b>Instagram</b> 203 followers / 605 posts</span><span class="cstat"><b>TikTok</b> 606 videos / 1,486 likes</span><span class="cstat"><b>YouTube</b> 312 subscribers / 162,471 lifetime views</span></div>
                 </article>
                 <article class="chan" aria-label="GTA6 Via Clips">
                   <h3>GTA6 Via Clips</h3>
@@ -561,6 +574,7 @@
                     <li><a class="plat" href="https://www.instagram.com/gta6viaclips/" target="_blank" rel="noopener" aria-label="GTA6 Via Clips on Instagram, @gta6viaclips (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span><span class="pname">Instagram</span><span class="handle">@gta6viaclips</span><span class="arr" aria-hidden="true">↗</span></a></li>
                     <li><a class="plat" href="https://www.facebook.com/gta6viaclips/" target="_blank" rel="noopener" aria-label="GTA6 Via Clips on Facebook (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 21v-7h2.6l.5-3.2h-3.1V8.7c0-.9.4-1.5 1.6-1.5h1.7V4.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4v2.2H8.2V14h2.7v7z"/></svg></span><span class="pname">Facebook</span><span class="arr" aria-hidden="true">↗</span></a></li>
                   </ul>
+                  <div class="cstats" aria-label="GTA6 Via Clips statistics as of December 18, 2026"><span class="cstat"><b>TikTok</b> 11 followers / 419 likes / ~86 videos</span><span class="cstat"><b>YouTube</b> 2 subscribers / 87 videos / 547 views</span><span class="cstat"><b>Best video</b> 10.8K views</span></div>
                 </article>
                 <article class="chan" aria-label="Robloxia For Reel">
                   <h3>Robloxia For Reel</h3>
@@ -569,6 +583,7 @@
                     <li><a class="plat" href="https://www.youtube.com/@robloxiaforreel" target="_blank" rel="noopener" aria-label="Robloxia For Reel on YouTube, @robloxiaforreel (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3v5.4l4.8-2.7z" fill="currentColor" stroke="none"/></svg></span><span class="pname">YouTube</span><span class="handle">@robloxiaforreel</span><span class="arr" aria-hidden="true">↗</span></a></li>
                     <li><a class="plat" href="https://www.tiktok.com/@robloxiaforreel" target="_blank" rel="noopener" aria-label="Robloxia For Reel on TikTok, @robloxiaforreel (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M14.5 4v10.2"/><path d="M14.5 4c.4 2.6 2.1 4.3 4.8 4.6"/><circle cx="10.6" cy="17.6" r="3.9"/></svg></span><span class="pname">TikTok</span><span class="handle">@robloxiaforreel</span><span class="arr" aria-hidden="true">↗</span></a></li>
                   </ul>
+                  <div class="cstats" aria-label="Robloxia For Reel statistics as of December 18, 2026"><span class="cstat"><b>TikTok</b> 12 followers / 285 likes / 82 videos</span><span class="cstat"><b>YouTube</b> 82 subscribers / 81 videos / 70,620 views</span></div>
                 </article>
                 <article class="chan" aria-label="Fortnite Playouts">
                   <h3>Fortnite Playouts</h3>
@@ -577,6 +592,7 @@
                     <li><a class="plat" href="https://www.youtube.com/@fortniteplayouts" target="_blank" rel="noopener" aria-label="Fortnite Playouts on YouTube, @fortniteplayouts (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3v5.4l4.8-2.7z" fill="currentColor" stroke="none"/></svg></span><span class="pname">YouTube</span><span class="handle">@fortniteplayouts</span><span class="arr" aria-hidden="true">↗</span></a></li>
                     <li><a class="plat" href="https://www.tiktok.com/@fortniteplayouts" target="_blank" rel="noopener" aria-label="Fortnite Playouts on TikTok, @fortniteplayouts (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M14.5 4v10.2"/><path d="M14.5 4c.4 2.6 2.1 4.3 4.8 4.6"/><circle cx="10.6" cy="17.6" r="3.9"/></svg></span><span class="pname">TikTok</span><span class="handle">@fortniteplayouts</span><span class="arr" aria-hidden="true">↗</span></a></li>
                   </ul>
+                  <div class="cstats" aria-label="Fortnite Playouts statistics as of December 18, 2026"><span class="cstat"><b>TikTok</b> 12 followers / 691 likes / 81 videos</span><span class="cstat"><b>YouTube</b> 11 subscribers / 79 videos / 8,449 views</span></div>
                 </article>
                 <article class="chan" aria-label="Minecraft Vdz">
                   <h3>Minecraft Vdz</h3>
@@ -585,6 +601,7 @@
                     <li><a class="plat" href="https://www.youtube.com/@MinecraftVdz" target="_blank" rel="noopener" aria-label="Minecraft Vdz on YouTube, @MinecraftVdz (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3v5.4l4.8-2.7z" fill="currentColor" stroke="none"/></svg></span><span class="pname">YouTube</span><span class="handle">@MinecraftVdz</span><span class="arr" aria-hidden="true">↗</span></a></li>
                     <li><a class="plat" href="https://www.tiktok.com/@minecraftvdz" target="_blank" rel="noopener" aria-label="Minecraft Vdz on TikTok, @minecraftvdz (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M14.5 4v10.2"/><path d="M14.5 4c.4 2.6 2.1 4.3 4.8 4.6"/><circle cx="10.6" cy="17.6" r="3.9"/></svg></span><span class="pname">TikTok</span><span class="handle">@minecraftvdz</span><span class="arr" aria-hidden="true">↗</span></a></li>
                   </ul>
+                  <div class="cstats" aria-label="Minecraft Vdz statistics as of December 18, 2026"><span class="cstat"><b>TikTok</b> 5 followers / 807 likes / 72 videos</span><span class="cstat"><b>YouTube</b> 14 subscribers / 70 videos / 35,273 views</span></div>
                 </article>
                 <article class="chan" aria-label="Dirty Money Daily">
                   <h3>Dirty Money Daily</h3>
@@ -593,6 +610,7 @@
                     <li><a class="plat" href="https://www.youtube.com/@thedirtymoneydaily" target="_blank" rel="noopener" aria-label="Dirty Money Daily on YouTube, @thedirtymoneydaily (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3v5.4l4.8-2.7z" fill="currentColor" stroke="none"/></svg></span><span class="pname">YouTube</span><span class="handle">@thedirtymoneydaily</span><span class="arr" aria-hidden="true">↗</span></a></li>
                     <li><a class="plat" href="https://www.tiktok.com/@thedirtymoneydaily" target="_blank" rel="noopener" aria-label="Dirty Money Daily on TikTok, @thedirtymoneydaily (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M14.5 4v10.2"/><path d="M14.5 4c.4 2.6 2.1 4.3 4.8 4.6"/><circle cx="10.6" cy="17.6" r="3.9"/></svg></span><span class="pname">TikTok</span><span class="handle">@thedirtymoneydaily</span><span class="arr" aria-hidden="true">↗</span></a></li>
                   </ul>
+                  <div class="cstats" aria-label="Dirty Money Daily statistics as of December 18, 2026"><span class="cstat"><b>TikTok</b> 8 followers / 86 likes / 30 videos</span><span class="cstat"><b>YouTube</b> 2 subscribers / 29 videos / 412 views</span></div>
                 </article>
                 <article class="chan" aria-label="Denied Daily TV">
                   <h3>Denied Daily TV</h3>
@@ -602,6 +620,7 @@
                     <li><a class="plat" href="https://www.youtube.com/@denieddailytv" target="_blank" rel="noopener" aria-label="Denied Daily TV on YouTube, @denieddailytv (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3v5.4l4.8-2.7z" fill="currentColor" stroke="none"/></svg></span><span class="pname">YouTube</span><span class="handle">@denieddailytv</span><span class="arr" aria-hidden="true">↗</span></a></li>
                     <li><a class="plat" href="https://www.tiktok.com/@denieddailytv" target="_blank" rel="noopener" aria-label="Denied Daily TV on TikTok, @denieddailytv (opens in a new tab)"><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M14.5 4v10.2"/><path d="M14.5 4c.4 2.6 2.1 4.3 4.8 4.6"/><circle cx="10.6" cy="17.6" r="3.9"/></svg></span><span class="pname">TikTok</span><span class="handle">@denieddailytv</span><span class="arr" aria-hidden="true">↗</span></a></li>
                   </ul>
+                  <div class="cstats" aria-label="Denied Daily TV status as of December 18, 2026"><span class="cstat">Coming soon — Episode 1 built, awaiting launch.</span></div>
                 </article>
               </div>
 
@@ -739,7 +758,7 @@
               </p>
               <div class="tstats" aria-label="Studio numbers">
                 <div class="cell"><b>03</b><span>iOS &amp; Android games</span></div>
-                <div class="cell"><b>2,285+</b><span>Reels / videos posted</span></div>
+                <div class="cell"><b>2,482+</b><span>Videos &amp; posts across all channels</span></div>
                 <div class="cell"><b>200</b><span>Dishes in GhostRiders — none ever delivered</span></div>
                 <div class="cell"><b>0</b><span>Personal data collected by our apps</span></div>
               </div>
@@ -796,12 +815,12 @@
                 <article class="proj" aria-label="Moes Visual Studio videos statistics">
                   <span class="picon picon-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3v5.4l4.8-2.7z" fill="currentColor" stroke="none"/></svg></span>
                   <h4>Moes Visual Studio videos</h4>
-                  <p class="pstatus">4 social channels · 3 new series</p>
+                  <p class="pstatus">7 channels · 3 new series</p>
                   <ul class="pstats-list">
-                    <li><b class="n">2,285+</b> reels &amp; videos posted</li>
-                    <li><b class="n">4,125+</b> followers &amp; subscribers</li>
-                    <li><b class="n">8,138+</b> likes counted</li>
-                    <li><b class="n">100%</b> documented</li>
+                    <li><b class="n">2,482+</b> videos &amp; posts</li>
+                    <li><b class="n">4,352</b> followers &amp; subscribers</li>
+                    <li><b class="n">277,772</b> known YouTube lifetime views</li>
+                    <li><b class="n">3,774</b> TikTok likes</li>
                   </ul>
                 </article>
 
